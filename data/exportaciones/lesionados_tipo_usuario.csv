@@ -1,0 +1,5 @@
+tipo_usuario,tipo_usuario_original,es_usuario_vulnerable,lesionados,fallecidos,sin_lesion,personas_involucradas,letalidad_por_1000_lesionados
+Peatón,Pedestrian,Sí,9134,119,682,9935,13.0
+Ocupante de vehículo,Occupant,No,32935,66,239979,272980,2.0
+Otro motorizado,Other Motorized,No,2997,34,633,3664,11.3
+Ciclista,Bicyclist,Sí,4574,10,960,5544,2.2

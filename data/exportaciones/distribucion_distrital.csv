@@ -1,0 +1,13 @@
+distrito,distrito_nombre,tipo_usuario,lesionados,fallecidos,poblacion_2020,tasa_lesionados_100k
+BROOKLYN,Brooklyn,Ciclista,1469,2,2736074,53.7
+MANHATTAN,Manhattan,Ciclista,1565,5,1694251,92.4
+BRONX,Bronx,Peatón,1480,17,1472654,100.5
+NO ESPECIFICADO,No especificado,Peatón,433,6,,
+STATEN ISLAND,Staten Island,Peatón,251,5,495747,50.6
+NO ESPECIFICADO,No especificado,Ciclista,125,0,,
+BROOKLYN,Brooklyn,Peatón,2911,40,2736074,106.4
+STATEN ISLAND,Staten Island,Ciclista,53,0,495747,10.7
+QUEENS,Queens,Peatón,2238,28,2405464,93.0
+BRONX,Bronx,Ciclista,466,1,1472654,31.6
+MANHATTAN,Manhattan,Peatón,1821,23,1694251,107.5
+QUEENS,Queens,Ciclista,896,2,2405464,37.2
